@@ -40,6 +40,7 @@ button:hover {
 
 h4 {
   color: black;
+  font-family: 'Courier New', Courier, monospace;
 }
 
 .title_block {
@@ -128,5 +129,49 @@ fieldset {
 
 #submitBtn:active {
   background-color:rgb(255, 253, 253);
+}
+
+.row-data:hover{
+  background-color: lightgoldenrodyellow;
+  opacity: 100%;
+}
+
+.row-data {
+  opacity: 60%;
+  transition: 
+    background-color 0.35s linear,
+    opacity 0.35s linear
+  
+}
+
+.row-data[data-status='Submitted'] {
+  background-color: rgb(122, 255, 113);
+}
+
+.row-data[data-status='In Progress'] {
+  background-color: rgb(243, 255, 75);
+}
+
+.row-data[data-status='No Response'] {
+  background-color: rgb(185, 185, 185);
+}
+
+.row-data[data-status='Denied'] {
+  background-color: rgb(255, 127, 118);
+}
+
+.row-data[data-status='Accepted'] {
+  background-color: rgb(255, 255, 255);
+}
+
+#modal {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  background-color: rgb(255, 255, 255);
+  width: 40%;
+  height: 60%;
+  transform: translate(-50%, -50%);
+  border-radius: 15px 15px 15px 15px;  
 }
 

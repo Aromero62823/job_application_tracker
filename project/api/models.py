@@ -24,7 +24,7 @@ class Application(models.Model):
         SUBMITTED = 'Submitted', 'SUBMITTED'
         DENIED = 'Denied', 'DENIED'
         ACCEPTED = 'Accepted', 'ACCEPTED'
-        NO_RESPONSE = 'No Reponse', 'NO RESPONSE'
+        NO_RESPONSE = 'No Response', 'NO RESPONSE'
 
 
     app_id = models.BigAutoField(primary_key=True)
